@@ -6,7 +6,7 @@
 
 **Asignatura:** Estructura de Computadores
 
-**Enlace del repositorio en GitHub:** [agregar enlace Aquí]
+**Enlace del repositorio en GitHub:** https://github.com/jamlopez93/mars_lab_mauricio_lopez
 
 ---
 
